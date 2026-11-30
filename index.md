@@ -1,8 +1,7 @@
 ---
 layout: default
 ---
-<section class="hero">
-{% include img.html src="home-1.jpg" alt="" %}
+<section class="hero" style="background-image: url('{{ '/assets/images/home-1.jpg' | relative_url }}')">
 <h1>Connecting Communities through Spatial Science and Environmental Resilience</h1>
 <a class="button" href="{{ '/about/' | relative_url }}">Learn More</a>
 </section>
@@ -27,7 +26,7 @@ I leverage a background in Geology and Geographic Information Science to bring a
 </div>
 </section>
 
-<section class="section split" markdown="1">
+<section class="section dark split" markdown="1">
 <div markdown="1">
 ### Ready to take the next step?
 

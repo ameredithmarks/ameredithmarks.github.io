@@ -3,7 +3,7 @@ layout: default
 title: About
 permalink: /about/
 ---
-{% include img.html src="about-1.jpg" alt="" %}
+<div class="banner">{% include img.html src="about-1.jpg" alt="" %}</div>
 
 ## Transforming lives through the power of the outdoors.
 

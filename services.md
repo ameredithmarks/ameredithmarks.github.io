@@ -3,7 +3,7 @@ layout: default
 title: Services
 permalink: /services/
 ---
-{% include img.html src="services-1.jpg" alt="" %}
+<div class="banner">{% include img.html src="services-1.jpg" alt="" %}</div>
 
 ## Let’s talk!
 

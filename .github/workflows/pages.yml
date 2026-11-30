@@ -28,7 +28,7 @@ jobs:
         env:
           JEKYLL_ENV: production
       # Catch broken internal links and missing images before publishing
-      - run: bundle exec htmlproofer _site --disable-external --swap-urls "^${{ steps.pages.outputs.base_path }}:"
+      - run: bundle exec htmlproofer _site --disable-external
       - uses: actions/upload-pages-artifact@v3
 
   deploy:

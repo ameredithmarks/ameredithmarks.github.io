@@ -1,6 +1,6 @@
 # Portfolio site
 
-Personal portfolio website, built with [Jekyll](https://jekyllrb.com/) and hosted free on GitHub Pages.
+Personal portfolio website, built with [Jekyll](https://jekyllrb.com/) and hosted free on GitHub Pages at https://ameredithmarks.github.io.
 
 ## Edit the site
 
@@ -18,11 +18,11 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Then open http://localhost:4000/portfolio-site/
+Then open http://localhost:4000/
 
 ## Check links and images
 
 ```bash
 bundle exec jekyll build
-bundle exec htmlproofer _site --disable-external --swap-urls '^/portfolio-site:'
+bundle exec htmlproofer _site --disable-external
 ```

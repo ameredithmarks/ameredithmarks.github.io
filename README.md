@@ -6,7 +6,7 @@ Personal portfolio website, built with [Jekyll](https://jekyllrb.com/) and hoste
 
 - Page text lives in the `.md` files (`index.md` is the home page; project pages are in `portfolio/`).
 - Photos live in `assets/images/`. Keep each under 400 KB.
-- Menu links and the contact email are in `_config.yml`.
+- Menu links and the LinkedIn link are in `_config.yml`.
 - Colors and fonts are in `assets/css/style.css`.
 
 Push to `main` and the site rebuilds and publishes in about a minute.

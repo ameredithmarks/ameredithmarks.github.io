@@ -6,7 +6,7 @@ layout: default
 {{ content }}
 {% if page.gallery %}
 <div class="gallery">
-  {% for img in page.gallery %}{% include img.html src=img alt="" %}{% endfor %}
+  {% for img in page.gallery %}<a href="{{ '/assets/images/' | append: img | relative_url }}" aria-label="View full image {{ forloop.index }} of {{ forloop.length }}">{% include img.html src=img alt="" %}</a>{% endfor %}
 </div>
 {% endif %}
 <nav class="pager">

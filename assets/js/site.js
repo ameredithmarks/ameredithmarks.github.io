@@ -36,5 +36,40 @@ if (frame) {
   });
 }
 
+// Click a gallery tile to see the whole image (tiles are cropped to 4:3)
+const tiles = [...document.querySelectorAll('.gallery a')];
+if (tiles.length) {
+  const box = document.createElement('dialog');
+  box.className = 'lightbox';
+  box.setAttribute('aria-label', 'Image viewer');
+  box.innerHTML = `<figure><img alt=""><figcaption></figcaption></figure>
+    <button class="lb-prev" aria-label="Previous image">&larr;</button>
+    <button class="lb-next" aria-label="Next image">&rarr;</button>
+    <button class="lb-close" aria-label="Close">&times;</button>`;
+  document.body.append(box);
+  const img = box.querySelector('img'), cap = box.querySelector('figcaption');
+  let i = 0;
+  const show = (n) => {
+    i = (n + tiles.length) % tiles.length;
+    img.src = tiles[i].href;
+    cap.textContent = `${i + 1} / ${tiles.length}`;
+  };
+  tiles.forEach((a, n) => a.addEventListener('click', (ev) => {
+    ev.preventDefault();
+    show(n);
+    box.showModal();
+  }));
+  box.querySelector('.lb-prev').onclick = () => show(i - 1);
+  box.querySelector('.lb-next').onclick = () => show(i + 1);
+  box.querySelector('.lb-close').onclick = () => box.close();
+  // Clicking the dark area around the image closes it
+  box.addEventListener('click', (ev) => { if (ev.target === box || ev.target.tagName === 'FIGURE') box.close(); });
+  box.addEventListener('keydown', (ev) => {
+    if (ev.key === 'ArrowLeft') show(i - 1);
+    if (ev.key === 'ArrowRight') show(i + 1);
+  });
+  box.addEventListener('close', () => tiles[i].focus());
+}
+
 const header = document.querySelector('.site-header');
 addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 10), { passive: true });

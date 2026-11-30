@@ -82,7 +82,7 @@ I leverage a background in Geology and Geographic Information Science to bring a
 <div class="mono">// 05 — Let’s talk</div>
 <h2>Intrigued? Let’s talk more.</h2>
 <p style="color:var(--mute)">Schedule a free 30 minute consult with me to talk through your goals and how we can work together.</p>
-<a class="button" href="{{ site.linkedin }}">Message me on LinkedIn</a>
+<a class="button" href="{{ site.linkedin }}" target="_blank" rel="noopener">Message me on LinkedIn</a>
 </div>
 <div class="reveal">{% include img.html src="home-4.jpg" alt="" %}</div>
 </section>

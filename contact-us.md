@@ -9,7 +9,7 @@ permalink: /contact-us/
 
 Ready to talk about your project? Contact me to learn more about our mission and work, or to become involved yourself.
 
-<a class="button" href="{{ site.linkedin }}">Message me on LinkedIn</a>
+<a class="button" href="{{ site.linkedin }}" target="_blank" rel="noopener">Message me on LinkedIn</a>
 </div>
 <div class="gallery">
 {% include img.html src="contact-us-1.jpg" alt="" %}

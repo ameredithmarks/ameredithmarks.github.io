@@ -1,9 +1,13 @@
 <footer class="site-footer">
+  <div class="map-furniture" aria-hidden="true">
+    <svg class="north" viewBox="0 0 40 60" width="24"><path d="M20 2 L32 50 L20 40 L8 50 Z" fill="currentColor"/><text x="20" y="60" text-anchor="middle" font-size="10" fill="currentColor">N</text></svg>
+    <div class="scalebar"><span></span><span></span><span></span><span></span><em>0 &nbsp;&nbsp; 1 &nbsp;&nbsp; 2 mi</em></div>
+  </div>
   <nav>
     <a href="{{ '/about/' | relative_url }}">About</a>
     <a href="{{ '/services/' | relative_url }}">Services</a>
-    <a href="{{ '/contact-us/' | relative_url }}">Contact Us</a>
+    <a href="{{ '/portfolio/' | relative_url }}">Portfolio</a>
     <a href="{{ site.linkedin }}">LinkedIn</a>
   </nav>
-  <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</p>
+  <p class="mono">&copy; {{ site.time | date: "%Y" }} {{ site.title }} · Made with maps and coffee</p>
 </footer>

@@ -17,7 +17,7 @@ layout: default
 </section>
 
 <section class="stats">
-<div class="reveal"><b data-count="300000" data-prefix="$" data-suffix="+">$300,000+</b><span>in grant funding helped win and manage</span></div>
+<div class="reveal"><b data-count="350000" data-prefix="$" data-suffix="+">$350,000+</b><span>in grant funding helped win and manage</span></div>
 <div class="reveal"><b data-count="7" data-suffix=" yrs">7 yrs</b><span>managing an outdoor facility for NC public schools</span></div>
 <div class="reveal"><b>M.S. GIS</b><span>Master of Science, 2026: spatial analysis, machine learning, data visualization</span></div>
 </section>

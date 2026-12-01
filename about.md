@@ -52,6 +52,11 @@ I spent seven years managing an outdoor facility for North Carolina public schoo
 {% include img.html src="about-6.jpg" alt="" %}
 </section>
 
+## Education
+
+- Master of Science in GIS, Northwest Missouri State University, 2026
+- Bachelor of Science in Geology, Conservation & Marine Biology, College of William & Mary
+
 ## Certifications
 
 - [Wilderness First Responder - NOLS, 2024](https://www.nols.edu/en/coursefinder/courses/wilderness-first-responder-WFR/)
